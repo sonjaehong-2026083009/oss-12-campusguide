@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -10,89 +9,171 @@
 </head>
 
 <body>
+  <!-- 공통 헤더 -->
   <header>
     <h1>ERICA LIFE</h1>
     <p>한양대학교 ERICA 캠퍼스 생활 가이드</p>
   </header>
 
+  <!-- 공통 메뉴 -->
   <nav aria-label="주요 메뉴">
     <ul>
       <li><a href="../index.html">홈</a></li>
       <li><a href="facilities.html">시설 안내</a></li>
       <li><a href="campus-food.html">교내식당·카페·편의점</a></li>
-      <li><a href="study-rest.html">공부·휴식</a></li>
+      <li><a href="study-rest.html" aria-current="page">공부·휴식</a></li>
     </ul>
   </nav>
 
   <main>
+    <!-- 페이지 소개 -->
     <section>
       <h2>공부·휴식 공간 안내</h2>
       <p>
-        한양대학교 ERICA 캠퍼스에서 공부하거나
-        휴식할 수 있는 공간을 소개합니다.
+        한양대학교 ERICA 캠퍼스에서
+        공부하거나 휴식할 수 있는 공간을 소개합니다.
+      </p>
+      <p>
+        관심 있는 공간의 카드를 클릭하면
+        위치와 이용 정보를 자세히 확인할 수 있습니다.
       </p>
     </section>
 
+    <!-- 공부 공간 -->
     <section>
       <h2>공부하기 좋은 공간</h2>
 
       <div class="cards">
+
+        <!-- 도서관 -->
         <a class="card place-card"
            href="study-details.html#library">
-          <img src="../images/library.jpg"
-               alt="도서관 사진">
+
+          <img
+            src="../images/library.png"
+            alt="도서관 사진"
+            loading="lazy"
+          >
+
           <h3>도서관</h3>
-          <p>개인 학습과 자료 열람을 위한 공간</p>
-          <span class="detail-link">상세 보기 →</span>
+          <p>
+            개인 학습과 자료 열람을 위한 공간입니다.
+          </p>
+          <span class="detail-link">
+            상세 보기 →
+          </span>
         </a>
 
+        <!-- 팀 프로젝트 공간 -->
         <a class="card place-card"
            href="study-details.html#team-study">
-          <img src="../images/team-study.jpg"
-               alt="팀 프로젝트 공간 사진">
+
+          <img
+            src="../images/team-study.png"
+            alt="팀 프로젝트 공간 사진"
+            loading="lazy"
+          >
+
           <h3>팀 프로젝트 공간</h3>
-          <p>조별 과제와 협업을 위한 공간</p>
-          <span class="detail-link">상세 보기 →</span>
+          <p>
+            조별 과제와 협업을 위한 공간입니다.
+          </p>
+          <span class="detail-link">
+            상세 보기 →
+          </span>
         </a>
 
+        <!-- 자율 학습 공간 -->
         <a class="card place-card"
            href="study-details.html#self-study">
-          <img src="../images/self-study.jpg"
-               alt="자율 학습 공간 사진">
+
+          <img
+            src="../images/self-study.jpeg"
+            alt="자율 학습 공간 사진"
+            loading="lazy"
+          >
+
           <h3>자율 학습 공간</h3>
-          <p>공강 시간에 공부할 수 있는 공간</p>
-          <span class="detail-link">상세 보기 →</span>
+          <p>
+            공강 시간이나 수업 전후에
+            공부할 수 있는 공간입니다.
+          </p>
+          <span class="detail-link">
+            상세 보기 →
+          </span>
         </a>
+
       </div>
     </section>
 
+    <!-- 휴식 공간 -->
     <section>
       <h2>휴식하기 좋은 공간</h2>
 
       <div class="cards">
+
+        <!-- 교내 휴게 공간 -->
         <a class="card place-card"
            href="study-details.html#rest-area">
-          <img src="../images/rest-area.jpg"
-               alt="교내 휴게 공간 사진">
+
+          <img
+            src="../images/rest-area.png"
+            alt="교내 휴게 공간 사진"
+            loading="lazy"
+          >
+
           <h3>교내 휴게 공간</h3>
-          <p>수업 사이에 휴식할 수 있는 공간</p>
-          <span class="detail-link">상세 보기 →</span>
+          <p>
+            수업 사이에 편안하게
+            휴식할 수 있는 공간입니다.
+          </p>
+          <span class="detail-link">
+            상세 보기 →
+          </span>
         </a>
 
+        <!-- 캠퍼스 산책로 -->
         <a class="card place-card"
            href="study-details.html#walking-path">
-          <img src="../images/walking-path.jpg"
-               alt="캠퍼스 산책로 사진">
+
+          <img
+            src="../images/walking-path.png"
+            alt="캠퍼스 산책로 사진"
+            loading="lazy"
+          >
+
           <h3>캠퍼스 산책로</h3>
-          <p>가볍게 걸으며 휴식할 수 있는 공간</p>
-          <span class="detail-link">상세 보기 →</span>
+          <p>
+            가볍게 산책하며
+            휴식을 취할 수 있는 공간입니다.
+          </p>
+          <span class="detail-link">
+            상세 보기 →
+          </span>
         </a>
+
       </div>
+    </section>
+
+    <!-- 이용 안내 -->
+    <section>
+      <h2>공간 이용 안내</h2>
+      <p>
+        각 공간의 사진이나 상세 보기를 클릭하면
+        위치, 특징, 이용 시간 등의 정보를
+        확인할 수 있습니다.
+      </p>
+      <p>
+        시설 운영 시간은 학사 일정 및
+        학교 운영 상황에 따라 변경될 수 있습니다.
+      </p>
     </section>
   </main>
 
+  <!-- 공통 푸터 -->
   <footer>
     <p>© 2026 ERICA LIFE</p>
   </footer>
+
 </body>
 </html>
