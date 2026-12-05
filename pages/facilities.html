@@ -1,16 +1,165 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <title>ERICA LIFE - 시설 안내</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시설 안내 | ERICA LIFE</title>
+  <link rel="stylesheet" href="../css/style.css">
+
+  <style>
+    .facility-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .facility-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .facility-title h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .facility-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .facility-card {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      overflow: hidden;
+      background: white;
+      transition: transform 0.2s;
+    }
+
+    .facility-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .facility-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .facility-info {
+      padding: 20px;
+    }
+
+    .facility-info h3 {
+      margin-bottom: 12px;
+    }
+
+    .facility-info p {
+      line-height: 1.7;
+    }
+
+    .facility-location {
+      margin-top: 12px;
+      color: #666;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .facility-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .facility-title h2 {
+        font-size: 26px;
+      }
+
+      .facility-card img {
+        height: 200px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <header>
+    <h1>ERICA LIFE</h1>
+    <p>한양대학교 ERICA 캠퍼스 생활 가이드</p>
+  </header>
 
-  <h1>ERICA LIFE</h1>
-  <h2>캠퍼스 시설 안내</h2>
+  <nav aria-label="주요 메뉴">
+    <ul>
+      <li><a href="../index.html">홈</a></li>
+      <li><a href="facilities.html">시설 안내</a></li>
+      <li><a href="campus-food.html">교내식당·카페·편의점</a></li>
+      <li><a href="study-rest.html">공부·휴식</a></li>
+    </ul>
+  </nav>
 
-  <p>ERICA 캠퍼스의 주요 시설을 소개합니다.</p>
+  <main class="facility-container">
+    <section class="facility-title">
+      <h2>캠퍼스 시설 안내</h2>
+      <p>캠퍼스 내 주요 시설을 소개합니다.</p>
+    </section>
 
+    <section class="facility-grid">
+      <article class="facility-card">
+        <img
+          src="../images/library.jpg"
+          alt="캠퍼스 학술정보관"
+        >
+        <div class="facility-info">
+          <h3>학술정보관</h3>
+          <p>
+            다양한 도서와 학습 공간을 제공하며
+            학생들의 학습과 연구를 지원하는 시설입니다.
+          </p>
+          <p class="facility-location">
+            📍 위치: 학생회관 옆 도로 건너 건물
+          </p>
+        </div>
+      </article>
+
+      <article class="facility-card">
+        <img
+          src="../images/student-center.jpg"
+          alt="캠퍼스 복지관"
+        >
+        <div class="facility-info">
+          <h3>복지관</h3>
+          <p>
+            학생들이 식사와 휴식을 즐기고
+            다양한 편의시설을 이용할 수 있는 공간입니다.
+          </p>
+          <p class="facility-location">
+            📍 위치: 학생회관 옆 건물 /
+            정문에서 직진 후 보이는 노란색 건물
+          </p>
+        </div>
+      </article>
+
+      <article class="facility-card">
+        <img
+          src="../images/sports-center.jpg"
+          alt="캠퍼스 체육관"
+        >
+        <div class="facility-info">
+          <h3>체육관</h3>
+          <p>
+            운동과 체력 증진을 위한 공간으로
+            학생들의 건강한 학교생활을 지원합니다.
+          </p>
+          <p class="facility-location">
+            📍 위치: 대운동장 옆 적색 건물
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 ERICA LIFE</p>
+    <p>오픈소스개발과 활용 팀 프로젝트</p>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>교내 식당·카페·편의점 안내 | ERICA LIFE</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #003876;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .home-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: white;
+            text-decoration: none;
+            border: 1px solid white;
+            padding: 7px 18px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .home-link:hover {
+            background-color: white;
+            color: #003876;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .category-nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 35px;
+        }
+
+        .category-nav a {
+            background-color: white;
+            color: #003876;
+            text-decoration: none;
+            padding: 11px 22px;
+            border-radius: 8px;
+            font-weight: bold;
+            border: 1px solid #dce3ed;
+            transition: 0.2s;
+        }
+
+        .category-nav a:hover {
+            background-color: #003876;
+            color: white;
+        }
+
+        .section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+            scroll-margin-top: 20px;
+        }
+
+        .section h2 {
+            color: #003876;
+            font-size: 22px;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #003876;
+        }
+
+        .section-description {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 480px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #edf2f8;
+            color: #003876;
+            padding: 13px 10px;
+            font-size: 14px;
+        }
+
+        td {
+            padding: 13px 10px;
+            border-bottom: 1px solid #e8edf2;
+            font-size: 14px;
+        }
+
+        tbody tr:hover {
+            background-color: #f5f8fc;
+        }
+
+        td:first-child {
+            font-weight: bold;
+        }
+
+        .phone {
+            color: #245da8;
+            text-decoration: none;
+        }
+
+        .phone:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #003876;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .container {
+                padding: 0 12px;
+            }
+
+            .section {
+                padding: 17px 12px;
+            }
+
+            .section h2 {
+                font-size: 19px;
+            }
+
+            .category-nav {
+                gap: 7px;
+            }
+
+            .category-nav a {
+                padding: 9px 13px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>교내 식당·카페·편의점 안내</h1>
+    <p>ERICA 캠퍼스 생활 편의시설 안내</p>
+<a href="../index.html" class="home-link">홈으로 돌아가기</a>
+</header>
+
+<main class="container">
+
+    <!-- 카테고리 이동 메뉴 -->
+    <nav class="category-nav">
+        <a href="#restaurant">교내 식당</a>
+        <a href="#convenience">편의점</a>
+        <a href="#cafe">음식점 및 카페</a>
+    </nav>
+
+    <!-- 1. 교내 식당 -->
+    <section class="section" id="restaurant">
+        <h2>🍚 교내 식당</h2>
+        <p class="section-description">
+            교내에서 이용할 수 있는 식당 및 푸드코트 안내입니다.
+        </p>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>명칭</th>
+                        <th>위치</th>
+                        <th>연락처</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>학생식당</td>
+                        <td>학생복지관 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>푸드코트</td>
+                        <td>학생복지관 2F</td>
+                        <td><a class="phone" href="tel:0314004539">031-400-4539</a></td>
+                    </tr>
+                    <tr>
+                        <td>교직원식당</td>
+                        <td>학생복지관 3F</td>
+                        <td><a class="phone" href="tel:0314004530">031-400-4530</a></td>
+                    </tr>
+                    <tr>
+                        <td>창의관식당</td>
+                        <td>창의관 1F</td>
+                        <td><a class="phone" href="tel:0314004532">031-400-4532</a></td>
+                    </tr>
+                    <tr>
+                        <td>창업보육센터식당</td>
+                        <td>창업보육센터 B1F</td>
+                        <td><a class="phone" href="tel:01028286269">010-2828-6269</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 2. 편의점 -->
+    <section class="section" id="convenience">
+        <h2>🏪 편의점</h2>
+        <p class="section-description">
+            캠퍼스 내 편의점 및 무인 편의시설 안내입니다.
+        </p>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>명칭</th>
+                        <th>위치</th>
+                        <th>연락처</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>세븐일레븐</td>
+                        <td>학생복지관 2F</td>
+                        <td><a class="phone" href="tel:0314064392">031-406-4392</a></td>
+                    </tr>
+                    <tr>
+                        <td>자판기형 편의점</td>
+                        <td>학술정보관 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>이마트24</td>
+                        <td>셔틀콕</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>CU</td>
+                        <td>창의관 1F</td>
+                        <td><a class="phone" href="tel:0314366095">031-436-6095</a></td>
+                    </tr>
+                    <tr>
+                        <td>세븐일레븐</td>
+                        <td>창의인재원교육관 1F</td>
+                        <td><a class="phone" href="tel:0314064541">031-406-4541</a></td>
+                    </tr>
+                    <tr>
+                        <td>세븐일레븐</td>
+                        <td>제3공학관 B1F</td>
+                        <td><a class="phone" href="tel:0314004549">031-400-4549</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 3. 음식점 및 카페 -->
+    <section class="section" id="cafe">
+        <h2>☕ 음식점 및 카페</h2>
+        <p class="section-description">
+            캠퍼스 내에서 이용할 수 있는 음식점과 카페 안내입니다.
+        </p>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>명칭</th>
+                        <th>위치</th>
+                        <th>연락처</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>카페드림커피숍</td>
+                        <td>학생복지관 1F</td>
+                        <td><a class="phone" href="tel:01051345316">010-5134-5316</a></td>
+                    </tr>
+                    <tr>
+                        <td>스타벅스</td>
+                        <td>학생복지관 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>뉴욕버거</td>
+                        <td>학생복지관 2F</td>
+                        <td><a class="phone" href="tel:0314004561">031-400-4561</a></td>
+                    </tr>
+                    <tr>
+                        <td>바비든든</td>
+                        <td>학생복지관 2F</td>
+                        <td><a class="phone" href="tel:0314004552">031-400-4552</a></td>
+                    </tr>
+                    <tr>
+                        <td>블루포트커피숍</td>
+                        <td>학생복지관 2F</td>
+                        <td><a class="phone" href="tel:07042689951">070-4268-9951</a></td>
+                    </tr>
+                    <tr>
+                        <td>Pan&Wok</td>
+                        <td>학생복지관 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>33떡볶이</td>
+                        <td>학생복지관 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>프레시부리또</td>
+                        <td>학생복지관 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>산쪼메라멘</td>
+                        <td>학생복지관 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>ING카페</td>
+                        <td>학생복지관 3F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>BHC치킨</td>
+                        <td>창의관 1F</td>
+                        <td><a class="phone" href="tel:0314366099">031-436-6099</a></td>
+                    </tr>
+                    <tr>
+                        <td>이모네(분식)</td>
+                        <td>창의관 1F</td>
+                        <td><a class="phone" href="tel:0314366088">031-436-6088</a></td>
+                    </tr>
+                    <tr>
+                        <td>그라찌에커피숍</td>
+                        <td>창의관 1F</td>
+                        <td><a class="phone" href="tel:0314366083">031-436-6083</a></td>
+                    </tr>
+                    <tr>
+                        <td>로봇카페</td>
+                        <td>학술정보관 1F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>오가다커피숍</td>
+                        <td>셔틀콕 1F</td>
+                        <td><a class="phone" href="tel:0314004537">031-400-4537</a></td>
+                    </tr>
+                    <tr>
+                        <td>블루포트커피숍</td>
+                        <td>경상대학 1F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>바르바커피</td>
+                        <td>ERICA컨벤션센터</td>
+                        <td><a class="phone" href="tel:0314368033">031-436-8033</a></td>
+                    </tr>
+                    <tr>
+                        <td>행복한짬뽕</td>
+                        <td>ERICA컨벤션센터</td>
+                        <td><a class="phone" href="tel:0314170606">031-417-0606</a></td>
+                    </tr>
+                    <tr>
+                        <td>무인카페 &amp; 간편식</td>
+                        <td>디자인대학 1F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>무인카페 &amp; 간편식</td>
+                        <td>예체능대학 2F</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>한대빵커피숍</td>
+                        <td>창업보육센터 1F</td>
+                        <td><a class="phone" href="tel:01050411124">010-5041-1124</a></td>
+                    </tr>
+                    <tr>
+                        <td>더베이크커피숍</td>
+                        <td>융합교육관 1F</td>
+                        <td><a class="phone" href="tel:0314004544">031-400-4544</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>ERICA LIFE | 한양대학교 ERICA 캠퍼스 생활 안내</p>
+    <p>교내 시설 정보는 운영 상황에 따라 변경될 수 있습니다.</p>
+</footer>
+
+</body>
+</html>
