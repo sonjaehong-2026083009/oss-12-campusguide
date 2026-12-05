@@ -9,36 +9,116 @@
 </head>
 
 <body>
+  <!-- 공통 헤더 -->
   <header>
     <h1>ERICA LIFE</h1>
     <p>한양대학교 ERICA 캠퍼스 생활 가이드</p>
   </header>
 
+  <!-- 공통 메뉴 -->
   <nav aria-label="주요 메뉴">
     <ul>
-      <li><a href="index.html">홈</a></li>
-      <li><a href="pages/facilities.html">시설 안내</a></li>
-      <li><a href="pages/campus-food.html">교내식당·카페·편의점</a></li>
-      <li><a href="pages/study-rest.html">공부·휴식</a></li>
+      <li>
+        <a href="index.html" aria-current="page">홈</a>
+      </li>
+      <li>
+        <a href="pages/facilities.html">시설 안내</a>
+      </li>
+      <li>
+        <a href="pages/campus-food.html">
+          교내식당·카페·편의점
+        </a>
+      </li>
+      <li>
+        <a href="pages/study-rest.html">공부·휴식</a>
+      </li>
     </ul>
   </nav>
 
   <main>
-    <section>
+    <!-- 환영 문구 -->
+    <section class="welcome-section">
       <h2>ERICA LIFE에 오신 것을 환영합니다!</h2>
-      <p>캠퍼스에서 필요한 정보를 한눈에 확인해 보세요.</p>
+      <p>
+        캠퍼스에서 필요한 정보를
+        한눈에 확인해 보세요.
+      </p>
     </section>
 
-    <section>
+    <!-- 캠퍼스 생활 둘러보기 -->
+    <section class="explore-section">
       <h2>캠퍼스 생활 둘러보기</h2>
-      <ul>
-        <li><a href="pages/facilities.html">캠퍼스 시설</a></li>
-        <li><a href="pages/campus-food.html">교내식당·카페·편의점</a></li>
-        <li><a href="pages/study-rest.html">공부 및 휴식 공간</a></li>
-      </ul>
+      <p>
+        ERICA 캠퍼스에서 필요한 정보를 찾아보세요.
+      </p>
+
+      <div class="explore-cards">
+
+        <!-- 캠퍼스 시설 카드 -->
+        <a href="pages/facilities.html"
+           class="explore-card">
+
+          <span class="explore-icon" aria-hidden="true">
+            🏫
+          </span>
+
+          <h3>캠퍼스 시설</h3>
+
+          <p>
+            캠퍼스의 주요 시설과
+            위치를 알아보세요.
+          </p>
+
+          <span class="explore-link">
+            자세히 보기 →
+          </span>
+        </a>
+
+        <!-- 교내식당·카페·편의점 카드 -->
+        <a href="pages/campus-food.html"
+           class="explore-card">
+
+          <span class="explore-icon" aria-hidden="true">
+            ☕
+          </span>
+
+          <h3>교내식당·카페·편의점</h3>
+
+          <p>
+            교내 식당과 카페,
+            편의시설 정보를 확인해 보세요.
+          </p>
+
+          <span class="explore-link">
+            자세히 보기 →
+          </span>
+        </a>
+
+        <!-- 공부·휴식 카드 -->
+        <a href="pages/study-rest.html"
+           class="explore-card">
+
+          <span class="explore-icon" aria-hidden="true">
+            📚
+          </span>
+
+          <h3>공부·휴식 공간</h3>
+
+          <p>
+            학습과 휴식을 위한
+            다양한 공간을 살펴보세요.
+          </p>
+
+          <span class="explore-link">
+            자세히 보기 →
+          </span>
+        </a>
+
+      </div>
     </section>
   </main>
 
+  <!-- 공통 푸터 -->
   <footer>
     <p>© 2026 ERICA LIFE</p>
     <p>오픈소스개발과 활용 팀 프로젝트</p>
