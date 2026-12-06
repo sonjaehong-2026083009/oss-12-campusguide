@@ -38,7 +38,7 @@ ERICA LIFE는 한양대학교 ERICA 학생들을 위한 캠퍼스 생활 정보 
 ## 6. 프로젝트 폴더 구조
 
 ```text
-ERICA-LIFE/
+oss-12-campusguide/
 ├── index.html
 ├── pages/
 │   ├── facilities.html
@@ -48,17 +48,18 @@ ERICA-LIFE/
 ├── css/
 │   └── style.css
 ├── images/
-│   ├── .gitkeep
 │   ├── library.png
-│   ├── rest-area.png
-│   ├── self-study.jpeg
 │   ├── team-study.png
+│   ├── self-study.jpeg
+│   ├── rest-area.png
 │   ├── walking-path.png
-│   ├── wireframe.jpeg
+│   ├── student-center.PNG
 │   ├── sports-center.PNG
-│   └── student-center.PNG
+│   └── wireframe.jpeg
+├── LICENSE
 └── README.md
 ```
+
 
 ## 7. 프로젝트 진행 현황
 
@@ -68,8 +69,21 @@ ERICA-LIFE/
 
 ## 8. 이미지 출처
 
-- 복지관 및 체육관 사진: 한양대학교 ERICA 공식 블로그
-- 기타 이미지: 출처 확인 후 추가 예정
+모든 사진은 **한양대학교 ERICA 공식 블로그**에서 가져왔으며, 비상업적 교육 목적(수업 과제)으로만 사용했습니다. 사진의 저작권은 원저작자에게 있습니다.
+
+| 파일 | 사용 페이지 | 출처 |
+|---|---|---|
+| library.png | 시설 안내, 공부·휴식 | 한양대학교 ERICA 공식 블로그 |
+| team-study.png | 공부·휴식 | 한양대학교 ERICA 공식 블로그 |
+| self-study.jpeg | 공부·휴식 | 한양대학교 ERICA 공식 블로그 |
+| rest-area.png | 공부·휴식 | 한양대학교 ERICA 공식 블로그 |
+| walking-path.png | 공부·휴식 | 한양대학교 ERICA 공식 블로그 |
+| student-center.PNG | 시설 안내 | 한양대학교 ERICA 공식 블로그 |
+| sports-center.PNG | 시설 안내 | 한양대학교 ERICA 공식 블로그 |
+| wireframe.jpeg | README | 팀 직접 제작 |
+
+교내식당·카페·편의점 정보는 한양대학교 ERICA 홈페이지의 편의시설 안내를 참고했습니다.
+
 
 ## 9. AI 활용 내역
 
@@ -82,3 +96,7 @@ ERICA-LIFE/
 ## 10. 배포 주소
 
 - GitHub Pages: [ERICA LIFE 바로가기](https://sonjaehong-2026083009.github.io/oss-12-campusguide/)
+
+## 11. 라이선스
+
+이 프로젝트의 코드는 [MIT License](LICENSE)를 따릅니다. 이미지는 라이선스 대상에서 제외되며, 저작권은 원저작자에게 있습니다.
