@@ -1,207 +1,175 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>교내 식당·카페·편의점 안내 | ERICA LIFE</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>교내 식당·카페·편의점 안내 | ERICA LIFE</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+  <!-- 팀 공통 스타일 (header · nav · footer · 색상 · 글꼴) -->
+  <link rel="stylesheet" href="../css/style.css">
 
-        body {
-            font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
-            background-color: #f5f7fa;
-            color: #333;
-            line-height: 1.6;
-        }
+  <!-- 이 페이지에만 쓰는 스타일 -->
+  <style>
+    /* 페이지 소개 */
+    .page-intro {
+      text-align: center;
+      margin-bottom: 25px;
+    }
 
-        header {
-            background-color: #003876;
-            color: white;
-            padding: 30px 20px;
-            text-align: center;
-        }
+    .page-intro p {
+      color: #526174;
+    }
 
-        header h1 {
-            font-size: 28px;
-            margin-bottom: 8px;
-        }
+    /* 구역 이동 버튼 (공통 nav 스타일 덮어쓰기) */
+    .category-nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 35px;
+      padding: 0;
+      background: none;
+      border: none;
+    }
 
-        header p {
-            font-size: 14px;
-            opacity: 0.9;
-        }
+    .category-nav a {
+      background-color: white;
+      color: #17365d;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: bold;
+      border: 1px solid #dce3ed;
+      transition: 0.2s;
+    }
 
-        .home-link {
-            display: inline-block;
-            margin-top: 15px;
-            color: white;
-            text-decoration: none;
-            border: 1px solid white;
-            padding: 7px 18px;
-            border-radius: 6px;
-            font-size: 14px;
-        }
+    .category-nav a:hover,
+    .category-nav a:focus-visible {
+      background-color: #17365d;
+      color: white;
+    }
 
-        .home-link:hover {
-            background-color: white;
-            color: #003876;
-        }
+    /* 구역 상자 */
+    .section {
+      background-color: white;
+      padding: 25px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+      scroll-margin-top: 20px;
+    }
 
-        .container {
-            max-width: 1100px;
-            margin: 30px auto;
-            padding: 0 20px;
-        }
+    .section h2 {
+      font-size: 22px;
+      margin-top: 0;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #17365d;
+    }
 
-        .category-nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 35px;
-        }
+    .section-description {
+      color: #777;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
 
-        .category-nav a {
-            background-color: white;
-            color: #003876;
-            text-decoration: none;
-            padding: 11px 22px;
-            border-radius: 8px;
-            font-weight: bold;
-            border: 1px solid #dce3ed;
-            transition: 0.2s;
-        }
+    /* 표 */
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+    }
 
-        .category-nav a:hover {
-            background-color: #003876;
-            color: white;
-        }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 480px;
+      text-align: center;
+    }
 
-        .section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 30px;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-            scroll-margin-top: 20px;
-        }
+    th {
+      background-color: #edf2f8;
+      color: #17365d;
+      padding: 13px 10px;
+      font-size: 14px;
+    }
 
-        .section h2 {
-            color: #003876;
-            font-size: 22px;
-            margin-bottom: 18px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid #003876;
-        }
+    td {
+      padding: 13px 10px;
+      border-bottom: 1px solid #e8edf2;
+      font-size: 14px;
+    }
 
-        .section-description {
-            color: #777;
-            font-size: 14px;
-            margin-bottom: 15px;
-        }
+    tbody tr:hover {
+      background-color: #f5f8fc;
+    }
 
-        .table-wrapper {
-            width: 100%;
-            overflow-x: auto;
-        }
+    td:first-child {
+      font-weight: bold;
+    }
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            min-width: 480px;
-            text-align: center;
-        }
+    .phone {
+      color: #245da8;
+      text-decoration: none;
+    }
 
-        th {
-            background-color: #edf2f8;
-            color: #003876;
-            padding: 13px 10px;
-            font-size: 14px;
-        }
+    .phone:hover {
+      text-decoration: underline;
+    }
 
-        td {
-            padding: 13px 10px;
-            border-bottom: 1px solid #e8edf2;
-            font-size: 14px;
-        }
+    /* 모바일 화면 */
+    @media (max-width: 600px) {
+      .section {
+        padding: 17px 12px;
+      }
 
-        tbody tr:hover {
-            background-color: #f5f8fc;
-        }
+      .section h2 {
+        font-size: 19px;
+      }
 
-        td:first-child {
-            font-weight: bold;
-        }
+      .category-nav {
+        gap: 7px;
+      }
 
-        .phone {
-            color: #245da8;
-            text-decoration: none;
-        }
-
-        .phone:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            background-color: #003876;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 40px;
-            font-size: 13px;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 22px;
-            }
-
-            .container {
-                padding: 0 12px;
-            }
-
-            .section {
-                padding: 17px 12px;
-            }
-
-            .section h2 {
-                font-size: 19px;
-            }
-
-            .category-nav {
-                gap: 7px;
-            }
-
-            .category-nav a {
-                padding: 9px 13px;
-                font-size: 13px;
-            }
-        }
-    </style>
+      .category-nav a {
+        padding: 9px 13px;
+        font-size: 13px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <!-- 공통 헤더 -->
+  <header>
+    <h1>ERICA LIFE</h1>
+    <p>한양대학교 ERICA 캠퍼스 생활 가이드</p>
+  </header>
 
-<header>
-    <h1>교내 식당·카페·편의점 안내</h1>
-    <p>ERICA 캠퍼스 생활 편의시설 안내</p>
-<a href="../index.html" class="home-link">홈으로 돌아가기</a>
-</header>
+  <!-- 공통 메뉴 -->
+  <nav aria-label="주요 메뉴">
+    <ul>
+      <li><a href="../index.html">홈</a></li>
+      <li><a href="facilities.html">시설 안내</a></li>
+      <li><a href="campus-food.html" aria-current="page">교내식당·카페·편의점</a></li>
+      <li><a href="study-rest.html">공부·휴식</a></li>
+    </ul>
+  </nav>
 
-<main class="container">
+<main>
 
-    <!-- 카테고리 이동 메뉴 -->
-    <nav class="category-nav">
+    <!-- 페이지 소개 -->
+    <section class="page-intro">
+        <h2>교내 식당·카페·편의점 안내</h2>
+        <p>ERICA 캠퍼스에서 이용할 수 있는 식당, 편의점, 음식점과 카페를 소개합니다.</p>
+    </section>
+
+    <!-- 구역 이동 메뉴 -->
+    <nav class="category-nav" aria-label="구역 이동">
         <a href="#restaurant">교내 식당</a>
         <a href="#convenience">편의점</a>
         <a href="#cafe">음식점 및 카페</a>
     </nav>
+
 
     <!-- 1. 교내 식당 -->
     <section class="section" id="restaurant">
@@ -436,10 +404,10 @@
 
 </main>
 
-<footer>
-    <p>ERICA LIFE | 한양대학교 ERICA 캠퍼스 생활 안내</p>
-    <p>교내 시설 정보는 운영 상황에 따라 변경될 수 있습니다.</p>
-</footer>
-
+  <!-- 공통 푸터 -->
+  <footer>
+    <p>© 2026 ERICA LIFE · 오픈소스개발과 활용 12팀</p>
+    <p>정보 출처: 한양대학교 ERICA 홈페이지 편의시설 안내 · 이미지 출처: 한양대학교 ERICA 공식 블로그 (README 참고)</p>
+  </footer>
 </body>
 </html>
