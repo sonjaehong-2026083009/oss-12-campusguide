@@ -2,6 +2,8 @@
 
 # ERICA LIFE
 
+**배포 사이트:** [ERICA LIFE 바로가기](https://sonjaehong-2026083009.github.io/oss-12-campusguide/)
+
 ## 1. 프로젝트 소개
 ERICA LIFE는 한양대학교 ERICA 학생들을 위한 캠퍼스 생활 정보 안내 웹사이트입니다.
 
@@ -62,7 +64,7 @@ ERICA-LIFE/
 
 - M1: 프로젝트 기획 및 기본 HTML 구조 작성 완료
 - M2: 페이지별 콘텐츠 작성 및 CSS 적용 완료
-- M3: 최종 점검 및 GitHub Pages 배포 준비
+- M3: 최종 점검 및 GitHub Pages 배포 완료
 
 ## 8. 이미지 출처
 
@@ -79,4 +81,4 @@ ERICA-LIFE/
 
 ## 10. 배포 주소
 
-- GitHub Pages 배포 완료 후 주소 추가 예정
+- GitHub Pages: [ERICA LIFE 바로가기](https://sonjaehong-2026083009.github.io/oss-12-campusguide/)
