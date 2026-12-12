@@ -14,7 +14,7 @@ body {
 
 /* 상단 헤더 */
 header {
-    background-color: #17365d;
+    background-color: #004483;
     color: white;
     text-align: center;
     padding: 30px 20px;
@@ -48,7 +48,7 @@ nav ul {
 
 nav a {
     display: inline-block;
-    color: #17365d;
+    color: #004483;
     text-decoration: none;
     padding: 8px 12px;
     border-radius: 6px;
@@ -71,7 +71,7 @@ section {
 }
 
 h2 {
-    color: #17365d;
+    color: #004483;
 }
 
 /* 카드 레이아웃 - Flexbox */
@@ -106,7 +106,7 @@ a:focus-visible {
 footer {
     text-align: center;
     padding: 20px;
-    background-color: #17365d;
+    background-color: #004483;
     color: white;
 }
 
@@ -177,7 +177,7 @@ footer {
 .detail-link {
     display: inline-block;
     margin-bottom: 20px;
-    color: #17365d;
+    color: #004483;
     font-weight: bold;
 }
 
@@ -185,7 +185,7 @@ footer {
 .back-link {
     display: inline-block;
     margin-bottom: 25px;
-    color: #17365d;
+    color: #004483;
     font-weight: bold;
 }
 
@@ -212,7 +212,7 @@ footer {
 }
 
 .place-detail h3 {
-    color: #17365d;
+    color: #004483;
     margin-top: 25px;
 }
 
@@ -245,7 +245,7 @@ footer {
 
 .info-table th {
     background-color: #e5edf5;
-    color: #17365d;
+    color: #004483;
 }
 
 .info-table tr:nth-child(even) {
@@ -338,7 +338,7 @@ footer {
 
 /* 카드 제목 */
 .explore-card h3 {
-    color: #17365d;
+    color: #004483;
     font-size: 19px;
     margin: 0 0 12px;
 }
@@ -353,7 +353,7 @@ footer {
 /* 자세히 보기 */
 .explore-link {
     margin-top: auto;
-    color: #17365d;
+    color: #004483;
     font-weight: bold;
 }
 
